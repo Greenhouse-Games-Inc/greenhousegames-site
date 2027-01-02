@@ -127,3 +127,9 @@ select{display:block;font:inherit;width:100%;max-width:24rem;margin-top:.3rem;pa
 .star b{position:absolute;inset:.35rem 0 0;display:grid;place-items:center;font:1.5rem/1 Coiny,sans-serif;color:#3a2208;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
 
 .film{display:block;width:calc(100% - 8px);max-width:46rem;height:auto;aspect-ratio:16/9;margin:4px auto 1.6rem;border-radius:16px;background:#2c7a1b;box-shadow:0 0 0 4px var(--tan)}
+
+.bar a.tongue{margin-left:.5rem;padding:.5rem .9rem .35rem;border:2px solid #fff3d3;border-radius:999px;background:#35140a99;text-shadow:none}.bar a.tongue:hover{border-color:var(--gold)}
+@media(max-width:40rem){.bar a{padding-left:.5rem;padding-right:.5rem}.bar a.tongue{margin:.1rem 0 .3rem .2rem;padding:.7rem .7rem .55rem}}
+
+@media(min-width:40.01rem){:lang(fr) .chips span{flex-basis:5rem;white-space:nowrap}}
+:lang(fr) #paper a[data-t]::after{content:"Temps limité"}
